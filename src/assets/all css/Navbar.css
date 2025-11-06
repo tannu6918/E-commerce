@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond&display=swap');
+
+.icons{
+    display: flex;
+    gap: 20px;
+}
+.icons img{
+    height: 22px;
+    cursor: pointer;
+}
+.nav-link {
+  font-size: 17px;
+  font-weight: 500;
+  color: #363636;
+  padding-bottom: 5px;
+  text-decoration: none;
+}
+
+.show-count-img {
+  position: relative;
+display: flex;
+justify-content: center;
+}
+
+.show-count {
+    position: absolute;
+    background-color: #333;
+    color: white;
+    font-size: 11px;
+    bottom: 72px;
+    margin-left: 10px;
+    width: 16px;
+    height: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Login css  */
+
+
+
+
+.login-wrapper {
+  max-width: 400px;
+  padding: 1rem;
+  width: 100%;
+}
+
+
+.login-heading {
+  font-size: 25px;
+  font-weight: 400;
+  color: #1a1a1a;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+
+
+.form-control {
+  border: 1px solid #1a1a1a !important;
+  color: #8a8a9f !important;
+  font-size: 14px !important;
+ padding: 8px 10px !important;
+  box-shadow: none;
+  font-weight: 500px !important;
+  border-radius: 0px;
+}
+
+
+.login-links {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #1a1a1a !important;
+}
+
+.text-decoration-none{
+  color: rgb(46, 46, 46);
+  font-weight: 500;
+}
+
+
+.login-button {
+  background-color: black;
+  color: white;
+  font-size: 14px;
+  padding: 0.5rem 1.5rem;
+  margin-top: 1rem;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  border: none;
+}
+
+.login-button:hover {
+  background-color: #333;
+  color: #fff;
+}

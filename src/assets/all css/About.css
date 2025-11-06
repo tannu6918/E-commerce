@@ -1,0 +1,63 @@
+.about-section p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+     h1 {
+        font-size: 22px;
+        font-weight: 600;
+        letter-spacing: 0.05em;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0.5rem;
+        padding:35px 0px;
+        color: #6d6d6d;
+    }
+    h1 strong {
+      font-weight: 600;
+      color: #000;
+    }
+    .line {
+      border-bottom: 2px solid #000000;
+      width: 56px; 
+      display: inline-block;
+      margin-left: 0.5rem;
+    }
+
+.choose-us{
+  margin-top: 60px;
+}
+.choose-us h1{
+    font-size: 22px;
+      font-weight: 600;
+      display: flex;
+      justify-content: start;
+      align-items: center;
+      color: #6d6d6d;
+      padding: 0px 0px !important;
+}
+.choose-us h1 strong {
+  font-weight: 600;
+  color: #000;
+}
+.choose-us .line {
+  border-bottom: 2px solid #000000;
+  width: 56px; 
+  display: inline-block;
+  margin-left: 0.5rem;
+}
+
+.about-cards{
+  margin-top: 40px;
+  max-width: 1200px;
+}
+.about-card{
+  padding: 60px;
+  border: 1px solid #dadada;
+
+}
+.about-cards p{
+  font-size: 14px;
+  font-weight: 400;
+  color: #3f3f3f;
+}

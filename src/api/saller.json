@@ -1,0 +1,37 @@
+[
+  {
+     "id": 1,
+    "title": "Midnight Muse Bodycon",
+    "price": "Rs.1999",
+    "imgSrc": "https://res.cloudinary.com/dsbdbtrhk/image/upload/v1747380323/ocr2jta7ezwll9ufwqad.png",
+    "alt": "Midnight Muse Bodycon dress black background, woman standing with hand on hip"
+  },
+  {
+     "id": 2,
+    "title": "Blush Bloom Bodycon",
+    "price": "Rs.1999",
+    "imgSrc": "https://res.cloudinary.com/dsbdbtrhk/image/upload/v1747379789/twf5o2qex89xz5az6ydl.jpg",
+    "alt": "Blush Bloom Bodycon pink dress, woman standing sideways with city night background"
+  },
+  {
+     "id": 3,
+    "title": "Noir Nights Mini Bodycon",
+    "price": "Rs.1999",
+    "imgSrc": "https://storage.googleapis.com/a1aa/image/51289b9d-7430-4972-f64e-2816587c75e9.jpg",
+    "alt": "Noir Nights Mini Bodycon black dress with sheer sleeves, woman posing with hand on hip, light background"
+  },
+  {
+     "id": 4,
+    "title": "Pastel Muse Bodycon",
+    "price": "Rs.2999",
+    "imgSrc": "https://res.cloudinary.com/dsbdbtrhk/image/upload/v1747379441/t6hk79wco5tdbqa4ve3k.png",
+    "alt": "Pastel Muse Bodycon grey dress, woman standing with one hand raised, light background"
+  },
+  {
+     "id": 5,
+    "title": "Emerald Allure Bodycon",
+    "price": "Rs.1899",
+    "imgSrc": "https://storage.googleapis.com/a1aa/image/293fa41b-baf6-47ef-12a3-ce0b6ef07c02.jpg",
+    "alt": "Emerald Allure Bodycon green dress with puff sleeves, woman standing outdoors with palm tree shadow"
+  }
+]

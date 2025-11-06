@@ -1,0 +1,75 @@
+.filter-box {
+      border: 1px solid #dee2e6;
+      padding: 16px;
+      margin-bottom: 24px;
+    }
+
+    .filter-title {
+      font-size: 12px;
+      font-weight: bold;
+      color: #000;
+      margin-bottom: 12px;
+    }
+
+    .filter-label {
+      font-size: 14px;
+      font-weight: 400;
+      color: #000;
+      margin-left: 8px;
+    }
+
+    .left-title {
+      font-size: 17px;
+      font-weight: 600;
+      color: #000;
+      margin-bottom: 30px;
+    }
+      .right-title {
+      font-size: 25px;
+      font-weight: 600;
+      color: #3f494b;
+      margin-bottom: 20px;
+     
+    }
+    .right-title span{
+        color: #979797;
+    }
+
+.right-title {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  gap: 10px; 
+}
+
+
+.right-title::after {
+  content: "";
+  display: inline-block;
+  width: 55px;
+  height: 2px;
+  background-color: #000;
+}
+.collection{
+    display: flex;
+    justify-content: space-between;
+}
+#dropdown-basic{
+border: 2px solid #d1d1d1;
+font-size: 12px;
+padding: 8px 15px;
+border-radius: 0px;
+color: #000;
+font-weight: 600;
+}
+
+.dropdown-item{
+   font-size: 14px;
+padding: 5px 15px;
+color: #000;
+font-weight: 600;
+}
+
+
+
+

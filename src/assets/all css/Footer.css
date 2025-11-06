@@ -1,0 +1,119 @@
+footer {
+  font-family: 'Inter', sans-serif;
+  color: #212529;
+  margin-top: 100px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.footer-content{
+    display: flex;
+    gap: 270px;
+}
+.get-touch{
+    display: flex;
+    justify-content: space-between;
+    gap: 150px;
+}
+.get-touch h6{
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+.get-touch ul li {
+    margin-bottom: 0.4rem;
+}
+.get-touch ul li a {
+    color: #555c63;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.footer-text{
+    padding-right: 80px;
+}
+
+
+
+@media (max-width: 768px) {
+  .footer-content {
+    align-items: center;
+    display: flex;
+    gap: 0px;
+  }
+ .footer-text{
+    padding-right: 0px;
+ }
+
+ .get-touch {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    margin-top: -20px;
+    margin-left: 47px;
+}
+
+  .get-touch ul {
+    padding: 0;
+  }
+  .chlothzy-image
+ {
+    flex: 1;
+    min-width: 500px;
+    padding: 20px;
+}
+.chlothzy-text h1{
+    padding: 0px;
+}
+}
+@media (max-width: 425px){
+    
+        .get-touch {
+        display: flex;
+        justify-content: space-between;
+        gap: 60px;
+        margin-top: 32px !important;
+        margin-left: 0px;
+    }
+        .chlothzy-image {
+        flex: 1;
+        min-width: 399px;
+        padding: 20px;
+    }
+    .chlothzy-text h1{
+   font-size: 1.5rem;
+}
+}
+@media (max-width: 375px){
+        .chlothzy-image {
+        flex: 1;
+        min-width: 345px;
+        padding: 20px;
+    }
+    .subscribe-form {
+    display: flex;
+    border: 1px solid #d1d5db;
+    margin: 0 auto;
+}
+
+input[type="email"]
+ {
+    flex-grow: 1;
+    padding: 12px 2px;
+    font-size: 17px;
+    font-weight: 500;
+    color: #9ca3af;
+    border: none;
+    outline: none;
+    font-family: 'Inter', sans-serif;
+}
+}
+@media (max-width: 320px){
+        .chlothzy-image {
+        flex: 1;
+        min-width: 293px;
+        padding: 20px;
+    }
+}

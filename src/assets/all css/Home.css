@@ -1,0 +1,191 @@
+.chlothzy-section {
+  /* padding: 60px 30px; */
+  border: 1px solid #a1a1a1;
+  margin-bottom: 50px;
+}
+
+.chlothzy-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.chlothzy-text {
+  flex: 1;
+  min-width: 200px;
+  padding: 20px;
+  margin-left: 20px;
+}
+.chlothzy-text p {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.chlothzy-text .our::before {
+  content: "";
+  display: inline-block;
+  width: 50px;
+  height: 2px;
+  background-color: #3b3b3b;
+}
+
+
+.chlothzy-text .shop::after {
+  content: "";
+  display: inline-block;
+  width: 50px;
+  height: 2px;
+  background-color: #3b3b3b;
+}
+
+
+
+.chlothzy-text h1{
+    font-size: 3.5rem;
+    color: #3b3b3b;
+    font-family: Prata, serif;
+}
+
+.chlothzy-image {
+  flex: 1;
+  min-width: 500px;
+  /* padding: 20px; */
+}
+
+.chlothzy-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+.text-bottom{
+  font-size: 19px;
+  font-weight: 600;
+  color: #2d3442;
+  margin-top: 10px;
+}
+.text-bottom-2{
+   font-size: 20px;
+  font-weight: 600;
+  color: #262e3f;
+  margin-top: 10px;
+  
+}
+
+
+@media (min-width: 1200px) {
+  .row.justify-content-center > [class*="col"] {
+    flex: 0 0 20%;
+    max-width: 20%;
+  }
+}
+
+.features{
+  margin-top: 60px;
+}
+
+
+
+.feature-item {
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.feature-icon {
+  font-size: 42px;
+  margin-bottom: 30px;
+}
+.border-check {
+  border: 3px solid black;
+  border-radius: 50%;   /* Circle shape */
+  padding: 5px;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-title {
+  font-weight: 600;
+  font-size: 18px;
+  color: #1f2937;
+  line-height: 1.25;
+  line-height: 14px;
+}
+
+.feature-description {
+  font-size: 17px;
+  font-weight: 500;
+  color: #9fa9b8;
+  margin-top: 4px;
+  
+}
+
+.subscribe-section {
+  max-width: 800px;
+  margin: 48px auto 0;
+  text-align: center;
+  margin-top: 80px;
+}
+
+.subscribe-small {
+  font-weight: 700;
+  font-size: 15px;
+
+}
+
+.subscribe-title {
+font-weight: 800;
+    font-size: 26px;
+
+}
+
+.subscribe-desc {
+font-size: 20px;
+margin-top: 10px;
+    margin-bottom: 24px;
+    color: #181818;
+}
+
+.subscribe-form{
+    display: flex;
+    border: 1px solid #d1d5db;
+    max-width: 630px;
+    margin: 0 auto;
+}
+
+input[type="email"] {
+  flex-grow: 1;
+  padding: 14px 16px;
+  font-size: 17px;
+  font-weight: 500;
+  color: #9ca3af;
+  border: none;
+  outline: none;
+  font-family: 'Inter', sans-serif;
+}
+
+input[type="email"]::placeholder {
+  color: #9ca3af;
+}
+
+button {
+  background-color: black;
+  color: white;
+  padding: 12px 24px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  font-family: 'Inter', sans-serif;
+  letter-spacing: 0.05em;
+}
